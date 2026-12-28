@@ -54,3 +54,10 @@ body { font-family: 'Buma Sindh', sans-serif; }
 *English: free OFL Arabic typefaces — two visibly different editions, TTF + woff2,
 specimen included. Independent functional alternatives; no glyphs, files, metrics
 or names taken from King Fahd Complex fonts, and no affiliation. See LIMITS.md.*
+
+## الأرقام واللاتينية / Digits & Latin
+
+- اللاتينية الأساسية (U+0020–U+007E) كاملة في كل خط، فالنص المختلط لا يتأثر.
+- الأرقام الغربية 0123456789 والشرقية ٠١٢٣٤٥٦٧٨٩ والفارسية ۰۱۲۳۴۵۶۷۸۹ موجودة كلها.
+- التبديل بينها بميزات OpenType: `ss20` شرقي، `ss21` فارسي، `ss22` غربي.
+  مثال CSS: `font-feature-settings: "ss20" 1;`

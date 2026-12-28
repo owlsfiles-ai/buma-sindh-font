@@ -1,5 +1,12 @@
 # بومة سند / صحراء سند — Buma Sindh & Sahra Sindh
 
+<!-- downloads:start -->
+## ⬇️ التحميل | Download
+
+- [⬇️ `buma-sindh-font-v1.0.0.zip`](https://github.com/owlsfiles-ai/buma-sindh-font/releases/download/v1.0.0/buma-sindh-font-v1.0.0.zip)
+- [صفحة الإصدارات | Releases](https://github.com/owlsfiles-ai/buma-sindh-font/releases)
+<!-- downloads:end -->
+
 بديل حر وظيفيًا للخط السندي: عادي وسميك، بتغطية كاملة لحروف السندية الخاصة (ٻ ڀ ڄ ڃ ڍ ڙ ڦ ڪ ڳ ڱ ڻ ھ وغيرها) في الإصدارين.
 
 **الأنماط:** Regular (عادي) · Bold (سميك/عريض) لكل إصدار
